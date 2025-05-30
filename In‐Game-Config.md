@@ -1,4 +1,3 @@
-## In-Game Config
 <details>
 <summary>2.0+ (click to expand)</summary>
 
