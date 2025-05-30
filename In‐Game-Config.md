@@ -1,6 +1,4 @@
-<details>
-<summary>2.0+ (click to expand)</summary>
-
+## Version 2.0+
 ### Main Config
  ![Ingame Config Mod Version 2.0.0 and up](https://github.com/user-attachments/assets/4d1b5270-2ac6-4bf0-a236-3094997758fd)
 - Enable Mod: enables / disables every part of the mod apart from the debug overlay
@@ -16,7 +14,7 @@ Enable / disable pausing of specific inventories by clicking on the correspondin
 - Compat mod class names: List of custom screens which don't get fully paused. When they're open Minecraft time passes slower instead.
 - Slow motion speed: Specifies how much screens should be slowed down
 - Enable Debug Mode: enables an overlay for easier mod compat configuration
-</details>
+## Version 1.2-1.5
 <details>
 <summary>1.2-1.5 (click to expand)</summary>
 
@@ -35,6 +33,8 @@ Enable / disable pausing of specific inventories by clicking on the correspondin
 - Time between compat ticks: Specifies how often (20 ticks = one second) screens listed in Compat mod class names are ticked
 - Enable Debug Mode: enables an overlay for easier mod compat configuration
 </details>
+
+## Previous Versions
 <details>
   <summary>0.1 - 1.1.2 (click to expand)</summary>
 
