@@ -1,6 +1,6 @@
 ## Version 1.2+
     
-1. Check whether you have assigned the keybind for "Add to Custom Screens".
+1. Assign the keybind for "Add to Custom Screens".
 2. Navigate to the menu you want to add and press the "Add to Custom Screens" key you assigned earlier. You should get a confirmation in chat when you do so.
 3. Verify it worked by checking if the screen is now paused.
 
